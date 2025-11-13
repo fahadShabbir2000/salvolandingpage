@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://kit-pro.fontawesome.com/releases/v5.10.2/css/pro-v4-font-face.min.css"
+        media="all">
+    <link rel="stylesheet" href="https://kit-pro.fontawesome.com/releases/v5.10.2/css/pro.min.css" media="all">
+    <link rel="stylesheet" href="https://kit-pro.fontawesome.com/releases/v5.10.2/css/pro-v4-shims.min.css" media="all">
+    <script type="text/javascript" src="https://kit.fontawesome.com/accc69602e.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="topheader ">
+        <div>
+            <a class="register barlow-regular">
+                <span>Register to shop now</span></a>
+            </a>
+
+        </div>
+        <div>
+            <a class="pizza barlow-regular">
+                <span>Pizza Specialists</span>
+            </a>
+        </div>
+
+        <div>
+            <a class="clock barlow-regular">
+                <span>6pm cut off for next day delivery</span>
+            </a>
+        </div>
+
+
+    </div>
+
+    <div>
+        <a class="barlow-regular sign-up" href="#">
+            <span>Sign up to shop</span>
+        </a>
+    </div>
+
+    <nav class="navbar container">
+        <div class="nav-left">
+            <span class="nav-toggle">
+                <i class="fa fa-bars " aria-hidden="true"></i>
+            </span>
+
+
+            <div class="logo">
+                <a href="#"><img class="logo-img" src="images/Salvo_logo_2x.webp" alt="Salvo Pizzas Logo"></a>
+            </div>
+            <div class="mobile-cart-icons">
+                <span class="usericon"></span>
+                <div class="cart-section-mobile">
+                    <span class=" cartcountred-mobile cartcountred">0</span>
+                    <i class="fas fa-shopping-cart carticon" aria-hidden="true"></i>
+
+                </div>
+
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products, categories, ..." class="search-input">
+                <button class="search-button">
+                    <svg class="aa-SubmitIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path
+                            d="M16.041 15.856c-0.034 0.026-0.067 0.055-0.099 0.087s-0.060 0.064-0.087 0.099c-1.258 1.213-2.969 1.958-4.855 1.958-1.933 0-3.682-0.782-4.95-2.050s-2.050-3.017-2.050-4.95 0.782-3.682 2.050-4.95 3.017-2.050 4.95-2.050 3.682 0.782 4.95 2.050 2.050 3.017 2.050 4.95c0 1.886-0.745 3.597-1.959 4.856zM21.707 20.293l-3.675-3.675c1.231-1.54 1.968-3.493 1.968-5.618 0-2.485-1.008-4.736-2.636-6.364s-3.879-2.636-6.364-2.636-4.736 1.008-6.364 2.636-2.636 3.879-2.636 6.364 1.008 4.736 2.636 6.364 3.879 2.636 6.364 2.636c2.125 0 4.078-0.737 5.618-1.968l3.675 3.675c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414z">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div>
+                <a href="#" class="buttonstyles barlow-regular">Sign up to shop</a>
+                <a href="#" class="buttonstyles barlow-regular">
+                    <i class="fal fa-user" aria-hidden="true"></i>
+                    My Account</a>
+            </div>
+
+            <div class="cart-section">
+                <a href="#" class=" barlow-regular cart-button">
+                    <i class="fas fa-shopping-cart carticon"></i>
+                    <span class="cartcount"> £0.00</span>
+
+                </a>
+                <span class="barlow-regular cartcountred">0</span>
+                <div class="minicart-min-order barlow-regular">Min Order £0</div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="search-bar-mobile">
+        <input type="text" placeholder="Search for products, categories, ..." class="search-input">
+        <button class="search-button">
+            <svg class="aa-SubmitIcon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                    d="M16.041 15.856c-0.034 0.026-0.067 0.055-0.099 0.087s-0.060 0.064-0.087 0.099c-1.258 1.213-2.969 1.958-4.855 1.958-1.933 0-3.682-0.782-4.95-2.050s-2.050-3.017-2.050-4.95 0.782-3.682 2.050-4.95 3.017-2.050 4.95-2.050 3.682 0.782 4.95 2.050 2.050 3.017 2.050 4.95c0 1.886-0.745 3.597-1.959 4.856zM21.707 20.293l-3.675-3.675c1.231-1.54 1.968-3.493 1.968-5.618 0-2.485-1.008-4.736-2.636-6.364s-3.879-2.636-6.364-2.636-4.736 1.008-6.364 2.636-2.636 3.879-2.636 6.364 1.008 4.736 2.636 6.364 3.879 2.636 6.364 2.636c2.125 0 4.078-0.737 5.618-1.968l3.675 3.675c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414z">
+                </path>
+            </svg>
+        </button>
+    </div>
+
+    <div class="navigationbar">
+
+        <ul class="navigationbar-ul container">
+            <div class="nav-dropdown-div">
+                <li class="shop">SHOP</li>
+                <div class="nav-dropdown">
+                    <ul>
+                        <span class="dropdown-span">
+                            <li class="dropdown-item">BRANDS</li>
+                            <ul class="dropdown-ul-inner">
+                                <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li> > </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li> > </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li> > </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li> > </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                </span>
+                            </ul>
+                        </span>
+                        <span class="dropdown-span">
+                            <li>DELIVERIES</li> > </i>
+                           <ul class="dropdown-ul-inner">
+                                <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                </span>
+                            </ul>
+                        </span>
+                        <span class="dropdown-span">
+                            <li>Social</li> > </i>
+
+                              <ul class="dropdown-ul-inner">
+                                <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                </span>
+                            </ul>
+
+                        </span>
+                        <span class="dropdown-span">
+                            <li>DELIVERIES</li> > </i>
+
+                            <ul class="dropdown-ul-inner">
+                                <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                </span>
+                            </ul>
+                        </span>
+                        <span class="dropdown-span">
+                            <li>Social</li> > </i>
+
+                               <ul class="dropdown-ul-inner">
+                                <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                    <li>DELIVERIES</li>  </i>
+
+                                </span> <span class="dropdown-span-inner">
+                                </span>
+                            </ul>
+
+                        </span>
+                    </ul>
+                </div>
+            </div>
+            <li>BRANDS</li>
+            <li>DELIVERIES</li>
+            <li>Social</li>
+
+        </ul>
+    </div>
+
+
+    <div class="header-spacer container">
+
+        <div class="main-heading">
+            <h1>
+                The UK’s leading Online Italian Food Wholesaler
+            </h1>
+        </div>
+
+        <div class="home-demo">
+
+            <div class="owl-carousel owl-theme">
+                <div class="item">
+                    <img src="images/banner_concepts_leaves_1389px_x_432px.webp" alt="carousel image 1">
+                </div>
+                <div class="item">
+                    <img src="images/october_specials_homepage_banner_2.webp" alt="carousel image 2">
+                </div>
+                <div class="item">
+                    <img src="images/salvo_christmas_2025_homepage_banners_desktop.webp" alt="carousel image 3">
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class=" search-section-main">
+
+            <div>
+                <h2 class="barlow-regular searchtitle">Start your search here and discover everything we have to offer…
+                </h2>
+            </div>
+
+            <div class="search-bar-main">
+                <input type="text" placeholder="Search for products, categories, ..." class="search-input-main"><button
+                    class="search-button-main"><i class="fas fa-search search-icon-height "></i></button>
+
+            </div>
+
+
+        </div>
+    </div>
+
+    <div class="container shopbycategory-section">
+
+        <h1 class="barlow-regular">Shop by category</h1>
+        <p class="description barlow-regular">Join us at Salvo1968 and be a part of our family, where we embrace
+            diversity and promote
+            inclusivity in the food industry. Our commitment to quality products extends beyond just ingredients, as we
+            believe in building strong relationships with our customers. We strive to provide knowledge and expertise to
+            empower your business and inspire you to create the very best of Italian-inspired dishes.
+
+        </p>
+
+    </div>
+
+    <div class="container  menu-cards">
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/Greci_.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Menu Solutions</h2>
+                <p>This range is dedicated to providing the best solutions for your business, take a closer look at what
+                    we
+                    have to offer.</p>
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/Home_Page_Pizza_Essentials.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Pizza Essentials</h2>
+                <p>Dive into the world of authentic Pizza ingredients, our range ensures you have everything you need
+                    for
+                    the perfect Pizza offering.</p>
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+
+            </div>
+        </div>
+
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/ariela_gelato04.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Made in the UK</h2>
+                <p>Explore our range of UK made products that are a testament to British quality, combining traditional
+                    techniques and sustainability.</p>
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <br />
+    <div class="container  menu-cards">
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/Greci_.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Menu Solutions</h2>
+                <p>This range is dedicated to providing the best solutions for your business, take a closer look at what
+                    we
+                    have to offer.</p>
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/Home_Page_Pizza_Essentials.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Pizza Essentials</h2>
+                <p>Dive into the world of authentic Pizza ingredients, our range ensures you have everything you need
+                    for
+                    the perfect Pizza offering.</p>
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+
+            </div>
+        </div>
+
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/ariela_gelato04.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Made in the UK</h2>
+                <p>Explore our range of UK made products that are a testament to British quality, combining traditional
+                    techniques and sustainability.</p>
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container industry-section">
+        <div>
+            <h2 class="Industry-heading">Industry</h2>
+        </div>
+        <p>
+            We have you covered, whether you’re running a classic Italian Pizzeria, a popular local pub, a busy deli, or
+            catering for schools and hospitality, you need quality ingredients to support your business.
+        </p>
+        <p>
+            With our industry-speciﬁc shopping guide, sourcing the right ingredients online has never been easier.
+
+        </p>
+        <p class="industry-hash"><b>#salvoknowspizza #returnofthedeli</b></p>
+    </div>
+
+
+
+    <div class="container  menu-cards">
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/Greci_.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Pizzeria / Restaurants</h2>
+
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/Home_Page_Pizza_Essentials.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Café / Deli</h2>
+
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+
+            </div>
+        </div>
+
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/ariela_gelato04.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Pubs / Hotels</h2>
+
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+
+            </div>
+        </div>
+        <div class="menu-card card1">
+            <img class="cardimage" src="images/ariela_gelato04.png" alt="Pizza Bases & Doughs">
+            <div class="card-content">
+                <h2 class="barlow-regular card-title">Schools / Catering</h2>
+                <a href="#" class="card-link">
+                    <span class="more">MORE</span>
+                    <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                        alt="">
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="container industry-section">
+        <div>
+            <h2 class="Industry-heading">Everything else we offer
+            </h2>
+        </div>
+        <p>
+            Our mission is to provide you with the highest quality products, expert guidance, and convenience all in one
+            place. We are dedicated to simplifying your experience and ensuring that you have access to industry-speciﬁc
+            resources for all your unique needs.
+        </p>
+        <p>
+            Keep up to date with our weekly newsletter, 'The Extra Slice', and keep the conversation going through our
+            engaging social communications on what's new!
+        </p>
+
+    </div>
+
+
+    <div class="last-card-menu">
+
+        <div class="container  menu-cards">
+            <div class="menu-card card1">
+                <img class="cardimage" src="images/Home_Row_3_1.jpg" alt="Pizza Bases & Doughs">
+                <div class="card-content">
+                    <h2 class="barlow-regular card-title">Brands</h2>
+
+                    <a href="#" class="card-link">
+                        <span class="more">MORE</span>
+                        <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                            alt="">
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="menu-card card1">
+                <img class="cardimage" src="images/Home_Row_3_2.jpg" alt="Pizza Bases & Doughs">
+                <div class="card-content">
+                    <h2 class="barlow-regular card-title">Pizza Essentials</h2>
+
+                    <a href="#" class="card-link">
+                        <span class="more">MORE</span>
+                        <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                            alt="">
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="menu-card card1">
+                <img class="cardimage" src="images/Luigi_Square.jpg" alt="Pizza Bases & Doughs">
+                <div class="card-content">
+                    <h2 class="barlow-regular card-title">Pizza Masterclass</h2>
+
+                    <a href="#" class="card-link">
+                        <span class="more">MORE</span>
+                        <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                            alt="">
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="menu-card card1">
+                <img class="cardimage" src="images/Home_Row_3_4.jpg" alt="Pizza Bases & Doughs">
+                <div class="card-content">
+                    <h2 class="barlow-regular card-title">Affiliations</h2>
+
+                    <a href="#" class="card-link">
+                        <span class="more">MORE</span>
+                        <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                            alt="">
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-card card1">
+                <img class="cardimage" src="images/Home_Row_3_5.jpg" alt="Pizza Bases & Doughs">
+                <div class="card-content">
+                    <h2 class="barlow-regular card-title">Newsletter</h2>
+
+                    <a href="#" class="card-link">
+                        <span class="more">MORE</span>
+                        <img src="https://salvo1968.co.uk/static/version1759912853/frontend/Salvo/default/en_GB/images/Arrow.svg"
+                            alt="">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="Connect-with-us container">
+        <div class="Connect-with-us-left">
+
+            <h2 class="whatsapp-heading-banner">
+                Chat to us
+                <br />
+                on Whatsapp
+            </h2>
+            <button class="connect-whatsapp"
+                href="https://api.whatsapp.com/send/?phone=+447842019181&amp;text=I'd%20like%20to%20connect%20with%20Salvo">Connect
+                now</button>
+            <img class="image-whatsapp" src="images/whatsapp-image.png" alt="WhatsApp Icon">
+        </div>
+        <div class="Connect-with-us-right">
+            <img class="salovoicon" src="images/Salvo_Savers_Logo.svg" alt="WhatsApp Icon">
+            <img class="salovoiconimg" src="./images/Salvo_Savers_Strapline.svg" />
+            <button class="connect-whatsapp"
+                href="https://api.whatsapp.com/send/?phone=+447842019181&amp;text=I'd%20like%20to%20connect%20with%20Salvo">Connect
+                now</button>
+        </div>
+    </div>
+
+    <div class="container newsletter-section">
+        <h2>Subscribe to our newsletter</h2>
+        <p>
+            Be the ﬁrst to get the latest information on new product ranges and offers
+        </p>
+    </div>
+
+    <div class="container ">
+        <div class="emailcontainer">
+            <input type="email" placeholder="Email address" class="newsletter-input">
+            <button class="newsletter-button">Subscribe</button>
+        </div>
+
+    </div>
+
+
+    <footer class="container footer-section">
+
+        <div class="footer-links">
+            <div class="footer-div">
+                <span class="footer-span">Our Story</span>
+                <span class="footer-span">Stories</span>
+                <span class="footer-span">Careers</span>
+
+            </div>
+
+            <div class="footer-div">
+                <span class="footer-span">How to order</span>
+                <span class="footer-span">Returns & Policies</span>
+                <span class="footer-span">Delivery Service</span>
+                <span class="footer-span">How to order</span>
+                <span class="footer-span">Returns & Policies</span>
+                <span class="footer-span">Delivery Service</span>
+
+            </div>
+            <div class="footer-fiftyw">
+                <span class="footer-span">Helping you Get Inspired</span>
+                <span class="footer-span">My Account</span>
+                <span class="footer-span">Checkout</span>
+                <span class="footer-span">Login</span>
+            </div>
+        </div>
+        <div class="footer-div">
+
+            <div class="social-icon">
+
+                <div class="social-icon-item">
+                    <a class="pagebuilder-button-primary" href="#" target="_blank" data-link-type="default"
+                        data-element="link" data-pb-style="TNCWHLP"><span data-element="link_text"></span></a>
+                </div>
+
+                <div class="social-icon-item">
+                    <a class="linkedin" href="#" target="_blank" data-link-type="default" data-element="link"
+                        data-pb-style="TNCWHLP"><span data-element="link_text"></span></a>
+                </div>
+                <div class="social-icon-item">
+                    <a class="whatsapp" href="#" target="_blank" data-link-type="default" data-element="link"
+                        data-pb-style="TNCWHLP"><span data-element="link_text"></span></a>
+                </div>
+
+                <div class="social-icon-item">
+                    <a class="instagram" href="#" target="_blank" data-link-type="default" data-element="link"
+                        data-pb-style="TNCWHLP"><span data-element="link_text"></span></a>
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <h4 class="customerservices">
+                Customer Service:
+            </h4>
+            <span class="customer-span">
+                sales@salvo1968.co.uk
+            </span>
+            <span class="customer-span">
+                Call Us: 0808 122 1968
+            </span>
+            <span class="customer-span">
+                Connect on WhatsApp
+            </span>
+        </div>
+    </footer>
+
+    <div class="container">
+        <div class="customersContainer">
+            <div class="customerservicesleft">
+                <p> 2025. All rights reserved</p>
+            </div>
+            <div class="customerservicesright">
+                <p>Part of Vita Food Group</p> <img src="./images/logos_2x_1.png" />
+            </div>
+        </div>
+
+        <hr />
+    </div>
+
+</body>
+
+</html>
+
+<script>
+    $(document).ready(function () {
+        $(".owl-carousel").owlCarousel({
+            items: 1,
+            loop: true,
+            margin: 0,
+            nav: true,
+            dots: false,
+            autoplay: true,
+            autoplayTimeout: 5000,
+            autoplayHoverPause: true,
+            navText: [
+                "<i class='fas fa-chevron-left'></i>",
+                "<i class='fas fa-chevron-right'></i>"
+            ]
+        });
+    });   
+</script>
